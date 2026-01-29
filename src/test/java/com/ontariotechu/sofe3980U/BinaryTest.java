@@ -155,7 +155,7 @@ public class BinaryTest
     @Test
     public void testAndZero() {
         Binary a = new Binary("101");
-        Binary b = new Binary("0");
+        Binary b = new Binary("00");
         assertEquals("0", Binary.and(a, b).getValue());
     }
 
@@ -188,3 +188,5 @@ public class BinaryTest
         assertEquals("101", Binary.multiply(a, b).getValue());
     }
 }
+
+// Testing does not make it work
